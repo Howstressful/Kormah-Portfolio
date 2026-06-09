@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sanitized PhishER configuration case study focused on phishing triage, automation, PhishML, and PhishRIP controls." />
+  <title>PhishER Case Study | Kormah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="Kormah portfolio home">KD</a>
+      <div class="nav-links always-visible">
+        <a href="index.html#projects">Back to Portfolio</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section case-study">
+      <p class="eyebrow">Sanitized Case Study</p>
+      <h1>PhishER Configuration and Automation</h1>
+      <p class="hero-text">
+        A client-facing PhishER configuration specification translated into a public-safe
+        portfolio case study. Client names, domains, mailbox addresses, internal templates,
+        and environment identifiers have been removed.
+      </p>
+
+      <div class="outcome-grid" aria-label="Case study outcomes">
+        <div>
+          <strong>21 / 35</strong>
+          <span>reported emails automatically resolved during a validation period</span>
+        </div>
+        <div>
+          <strong>First-match</strong>
+          <span>top-down action execution to keep outcomes deterministic</span>
+        </div>
+        <div>
+          <strong>Recoverable</strong>
+          <span>no permanent deletion; containment designed with rollback controls</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div>
+        <p class="eyebrow">Problem</p>
+        <h2>Too many user reports were unresolved or inconsistently categorized.</h2>
+      </div>
+      <p>
+        The PhishER environment needed a stronger operating model for user-reported email.
+        Heavy reliance on machine-learning classification alone left too many messages
+        unknown, unresolved, or incorrectly categorized. The goal was to reduce manual triage
+        while keeping remediation controlled and reversible.
+      </p>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">Approach</p>
+      <h2>Layered detection, separated from response.</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-topline">
+            <h3>Structured Tagging</h3>
+            <span>Detection</span>
+          </div>
+          <p>
+            Built a tagging model using strong indicators, weak indicators, spam indicators,
+            known platform context, platform-suspicious logic, clean classifications, and
+            PhishML output. Tags served as classification inputs rather than actions by
+            themselves.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <h3>Ordered Actions</h3>
+            <span>Response</span>
+          </div>
+          <p>
+            Designed a top-down action list where the first matching action determines the
+            final outcome. High-confidence threats are evaluated before review scenarios,
+            spam handling, fallback threat logic, and clean classification.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <h3>Review Before Remediation</h3>
+            <span>Safety</span>
+          </div>
+          <p>
+            Routed uncertain messages, including suspicious platform-based emails, into
+            review workflows instead of immediate removal. This reduced false-positive risk
+            while preserving analyst visibility.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <h3>Fallback Coverage</h3>
+            <span>PhishML</span>
+          </div>
+          <p>
+            Added fallback handling for messages identified as threats by PhishML even when
+            custom indicators did not trigger. This helped close detection gaps without making
+            custom rules dangerously broad.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div>
+        <p class="eyebrow">Action Model</p>
+        <h2>Clear categories kept triage predictable.</h2>
+      </div>
+      <div>
+        <ul class="project-list large-list">
+          <li><strong>Confirmed Threat:</strong> high-confidence malicious messages using strong indicators plus PhishML threat confidence.</li>
+          <li><strong>Threat Review:</strong> suspicious messages requiring analyst validation before remediation.</li>
+          <li><strong>Platform Threat Review:</strong> suspicious messages from commonly abused platforms where legitimacy can overlap with abuse.</li>
+          <li><strong>PhishML Threat Fallback:</strong> machine-learning threat detections without supporting custom indicators.</li>
+          <li><strong>Spam:</strong> non-malicious unsolicited messages separated from security workflows.</li>
+          <li><strong>Clean:</strong> legitimate messages with no suspicious characteristics.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section split">
+      <div>
+        <p class="eyebrow">Containment</p>
+        <h2>PhishRIP was documented with operational controls.</h2>
+      </div>
+      <p>
+        The specification documented how PhishRIP can identify and remove similar malicious
+        messages across mailboxes using known characteristics such as subject and sender.
+        The design emphasized safe operation: no permanent deletion, reversible actions,
+        and restoration through PhishER when needed. This made containment faster without
+        turning automation into an unsupervised chainsaw.
+      </p>
+    </section>
+
+    <section class="section contact">
+      <p class="eyebrow">Result</p>
+      <h2>Better automation with safer decision paths.</h2>
+      <p>
+        The updated process improved categorization, increased automatic resolution, reduced
+        unresolved reports, and created a repeatable model for continued tuning as phishing
+        patterns evolve.
+      </p>
+      <a class="button primary" href="index.html#contact">Contact Kormah</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Kormah. Sanitized public case study.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

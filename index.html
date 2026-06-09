@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kormah portfolio focused on cybersecurity engineering, phishing response, PhishER workflows, and technical projects." />
+  <title>Kormah | Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="#top" aria-label="Kormah portfolio home">KD</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Toggle navigation</span>
+        <span aria-hidden="true"></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow">Cybersecurity Engineer • Phishing Response • Security Operations</p>
+        <h1>Hi, I’m <span>Kormah.</span></h1>
+        <p class="hero-text">
+          I’m a cybersecurity engineer focused on phishing defense, incident triage,
+          security workflow improvement, and practical threat response. My strongest
+          portfolio work centers on PhishER and the operational processes that turn
+          suspicious emails into actionable security outcomes.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button secondary" href="Kormah-Resume-2026.pdf" target="_blank" rel="noreferrer">Open Resume</a>
+          <a class="button secondary" href="mailto:Kormahrocks@hotmail.com">Email Me</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Portfolio highlights">
+        <div>
+          <span class="metric">PhishER</span>
+          <span>Phishing triage and response workflows</span>
+        </div>
+        <div>
+          <span class="metric">SOC</span>
+          <span>Alert review, investigation, and escalation</span>
+        </div>
+        <div>
+          <span class="metric">2026</span>
+          <span>Cybersecurity resume available</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section split" id="about">
+      <div>
+        <p class="eyebrow">About</p>
+        <h2>Cybersecurity work grounded in real operational impact.</h2>
+      </div>
+      <p>
+        My current work as a cybersecurity engineer focuses on protecting users and
+        organizations from email-based threats. I use PhishER to support phishing triage,
+        categorize reported messages, improve response workflows, and help security teams
+        move faster from user report to investigation, containment, and resolution.
+      </p>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="eyebrow">Skills</p>
+      <h2>Security skills and tools</h2>
+      <div class="skill-grid" aria-label="Skills list">
+        <span>PhishER</span>
+        <span>Phishing analysis</span>
+        <span>Email threat triage</span>
+        <span>Incident response</span>
+        <span>Security operations</span>
+        <span>PhishML tuning</span>
+        <span>PhishRIP controls</span>
+        <span>Workflow improvement</span>
+        <span>User-reported threat handling</span>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">Portfolio Work</p>
+        <h2>Cybersecurity case studies and technical projects</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card featured-project">
+          <div class="project-topline">
+            <h3>PhishER Configuration and Automation Case Study</h3>
+            <span>Flagship Work</span>
+          </div>
+          <p>
+            Designed and documented a sanitized PhishER configuration model for a client-facing
+            phishing response implementation. The configuration used layered tagging, PhishML
+            confidence signals, ordered actions, review paths, and PhishRIP controls to improve
+            the handling of user-reported suspicious emails without exposing client information.
+          </p>
+
+          <div class="outcome-grid" aria-label="PhishER case study highlights">
+            <div>
+              <strong>21 / 35</strong>
+              <span>reports automatically resolved during a validation window</span>
+            </div>
+            <div>
+              <strong>Layered</strong>
+              <span>classification using strong, weak, spam, platform, and clean indicators</span>
+            </div>
+            <div>
+              <strong>Safer</strong>
+              <span>response model with review paths before remediation for uncertain cases</span>
+            </div>
+          </div>
+
+          <ul class="project-list">
+            <li>Built a top-down action model so the highest applicable risk level is handled first.</li>
+            <li>Combined custom detection rules with PhishML instead of relying on AI output alone.</li>
+            <li>Separated confirmed threats, review-needed messages, spam, fallback threats, and clean email.</li>
+            <li>Introduced fallback logic for messages PhishML identified as threats when custom rules did not trigger.</li>
+            <li>Documented PhishRIP behavior, rollback controls, and safety constraints to support responsible containment.</li>
+          </ul>
+          <p class="privacy-note">
+            Client names, domains, mailbox addresses, templates, and internal identifiers have been intentionally omitted.
+          </p>
+          <a href="phisher-case-study.html">Read sanitized case study</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <h3>Email Threat Triage Process</h3>
+            <span>Security Ops</span>
+          </div>
+          <p>
+            Practical security operations work focused on reviewing user-reported emails,
+            identifying suspicious indicators across headers, body content, raw source, and
+            attachments, then routing messages into the correct classification path.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <h3>Security Workflow Improvement</h3>
+            <span>Process</span>
+          </div>
+          <p>
+            Portfolio emphasis on making security work repeatable: clear action ordering,
+            deterministic first-match execution, consistent tags, reduced false positives,
+            and cleaner handoff between triage, review, and remediation.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <h3>Technical Web Projects</h3>
+            <span>HTML/CSS/JS</span>
+          </div>
+          <p>
+            Supporting technical projects showing frontend fundamentals, JavaScript,
+            structured problem solving, and comfort building small tools and interfaces.
+          </p>
+          <a href="../Launch-Checklist-Form/index.html">View example project</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <p class="eyebrow">Contact</p>
+      <h2>Let’s connect.</h2>
+      <p>
+        Want to talk cybersecurity, phishing defense, security operations, or technical projects?
+        Reach out through email, LinkedIn, or GitHub.
+      </p>
+      <div class="contact-links" aria-label="Contact links">
+        <a href="mailto:Kormahrocks@hotmail.com">Kormahrocks@hotmail.com</a>
+        <a href="https://www.linkedin.com/in/kormah-dorko-9560ab277" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/Howstressful" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+      <a class="button primary" href="Kormah-Resume-2026.pdf" target="_blank" rel="noreferrer">Download Resume</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Kormah. Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
